@@ -7,6 +7,9 @@ Haiyu Zhao, Yiwen Shan, Wangmeng Zuo, Yuanbiao Gou*, and Xi Peng*
 ## Installation
 
 ```bash
+git clone https://github.com/XLearning-SCU/2026-TPAMI-LaverNet.git LaverNet
+cd LaverNet
+
 conda create -n lavernet python=3.9 -y
 conda activate lavernet
 python -m pip install -r requirements.txt
